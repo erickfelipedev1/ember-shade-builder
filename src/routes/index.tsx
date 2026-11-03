@@ -290,7 +290,7 @@ function ChinaWord() {
 function FloatingWhatsApp() {
   return (
     <a
-      href="https://wa.me/5513991309727?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20importa%C3%A7%C3%A3o%20da%20China."
+      href="https://wa.me/5513991309727?text=Ol%C3%A1%21%20Vi%20voc%C3%AAs%20no%20Google%20e%20tenho%20interesse%20em%20importar%20da%20China.%20Podem%20me%20ajudar%3F"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Falar no WhatsApp"
